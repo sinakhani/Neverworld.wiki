@@ -16,3 +16,12 @@ cd build/
 . comp-MOM6
 ```
 
+## Notes for running in the directory Experiment_NL 
+
+```
+unlimit -s unlimited
+module unload intel intelmpi
+module load netcdf-fortran
+module load intelmpi/5.0+intel-15.0
+mpirun -n 16 ../build/Midway-intel/ocean_only/repro/MOM6
+```
