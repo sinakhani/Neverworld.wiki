@@ -5,7 +5,7 @@ Welcome to the Neverland wiki!
 ```bash
 cd build/
 . gen-makefile-FMS
-. compile-FMS
+. comp-FMS
 ```
 
 ## To generate Makefile and compile MOM6
@@ -13,6 +13,6 @@ cd build/
 ```bash
 cd build/
 . gen-makefile-MOM6
-. compile-MOM6
+. comp-MOM6
 ```
 
