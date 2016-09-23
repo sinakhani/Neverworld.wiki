@@ -28,7 +28,8 @@ mpirun -n 16 ../build/Midway-intel/ocean_only/repro/MOM6
 
 ## To run interactive jobs on Midway
 
-```sinteractive --partition=sandyb --nodes=4 --exclusive --constraint=ib --time=05:00:00
+```bash
+. sinteractive --partition=sandyb --nodes=4 --exclusive --constraint=ib --time=05:00:00
 ```
 
 ## Notes for branches
