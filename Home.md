@@ -36,6 +36,7 @@ mpirun -n 16 ../build/Midway-intel/ocean_only/repro/MOM6
 
 ```bash
 to get back to the original branch that includes Neverland configuration on Midway:
+
 cd src\MOM6
 .  git checkout skhani/Neverland
 ```
