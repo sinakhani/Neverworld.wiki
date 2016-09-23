@@ -31,3 +31,12 @@ mpirun -n 16 ../build/Midway-intel/ocean_only/repro/MOM6
 ```sinteractive --partition=sandyb --nodes=4 --exclusive --constraint=ib --time=05:00:00
 ```
 
+## Notes for branches
+
+```bash
+to get back to the original branch that includes Neverland configuration on Midway:
+cd src\MOM6
+.  git checkout skhani/Neverland
+```
+
+
