@@ -41,4 +41,14 @@ cd src\MOM6
 .  git checkout skhani/Neverland
 ```
 
+## To get the latest updates from dev/master into your branch at Midway
 
+```bash
+. git checkout dev/master
+
+. git pull
+
+. git checkout skhani/Neverland
+
+. git merge dev/master
+```
