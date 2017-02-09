@@ -52,7 +52,7 @@ cd src\MOM6
 
 . git merge dev/master
 
-And if we need a submodule update (new commits) do also the following
+- And if we need a submodule update (new commits) do also the following
 
 . git submodule update
 ```
