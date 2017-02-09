@@ -51,4 +51,8 @@ cd src\MOM6
 . git checkout skhani/Neverland
 
 . git merge dev/master
+
+And if we need a submodule update (new commits) do also the following
+
+. git submodule update
 ```
