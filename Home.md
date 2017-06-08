@@ -46,7 +46,7 @@ cd src\MOM6
 ```bash
 . git checkout dev/master
 
-. git pull
+. git pull https://github.com/NOAA-GFDL/MOM6.git dev/master
 
 . git checkout skhani/Neverland
 
