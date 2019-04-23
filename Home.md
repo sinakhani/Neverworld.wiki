@@ -59,5 +59,7 @@ cd src\MOM6
 ## To add my changes from my directory to the Github repository
 
 . git add 
+
 . git commit
+
 . git push -u https://github.com/sinakhani/Neverworld
