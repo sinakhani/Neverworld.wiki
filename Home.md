@@ -56,3 +56,6 @@ cd src\MOM6
 
 . git submodule update
 ```
+## To add my changes from my directory to the Github repository
+
+. git push -u https://github.com/sinakhani/Neverworld
