@@ -64,3 +64,8 @@ cd src\MOM6
 
 . git push -u https://github.com/sinakhani/Neverworld
 ```
+
+## To clone MOM6-examples to my directory for running 
+```bash
+. git clone --recursive https://github.com/NOAA-GFDL/MOM6-examples.git MOM6-examples
+```
