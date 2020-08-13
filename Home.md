@@ -69,3 +69,10 @@ cd src\MOM6
 ```bash
 . git clone --recursive https://github.com/NOAA-GFDL/MOM6-examples.git MOM6-examples
 ```
+
+## To add or remove a file from my directory
+```bash
+. git add "file name" or git rm -r "file name"
+. git commit -m 'I add new file!'
+. git push -u https://github.com/sinakhani/Anisotropic-SGS-in-LES-
+```
