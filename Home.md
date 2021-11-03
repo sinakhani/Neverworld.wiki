@@ -26,10 +26,11 @@ module load intelmpi/5.0+intel-15.0
 mpirun -n 16 ../build/Midway-intel/ocean_only/repro/MOM6
 ```
 
-## To run interactive jobs on Midway
+## To run interactive jobs on Midway / TACC
 
 ```bash
 . sinteractive --partition=sandyb --nodes=4 --exclusive --constraint=ib --time=05:00:00
+
 ```
 
 ## Notes for branches
