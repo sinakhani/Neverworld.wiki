@@ -75,5 +75,5 @@ cd src\MOM6
 ```bash
 . git add "file name" or git rm -r "file name"
 . git commit -m 'I add new file!'
-. git push -u https://github.com/sinakhani/Anisotropic-SGS-in-LES or just simply git push -u
+. git push -u https://github.com/sinakhani/Anisotropic-SGS-in-LES or just simply git push main origin main
 ```
