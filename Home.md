@@ -77,3 +77,12 @@ cd src\MOM6
 . git commit -m 'I add new file!'
 . git push -u https://github.com/sinakhani/Anisotropic-SGS-in-LES
 ```
+
+## To fork a repository
+```bash
+. navigate to "[global-workflow]" on GitHub.com
+. click on Fork in the top right corner
+. select "Copy the develop branch only"
+. clone the code into your directory from the branch you just created
+```
+
